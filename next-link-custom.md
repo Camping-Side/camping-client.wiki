@@ -38,7 +38,7 @@ export default function CustomLink(props: Props) {
 }
 ```
 props로 href와 children을 받습니다.
-href는 object, string 2가지 type을 넘겨줄수 있어요! object querty string이 필요한경우, string은 단순 url입니다.
+href는 object, string 2가지 type을 넘겨줄수 있어요! object는 querty string이 필요한경우, string은 단순 url입니다.
 children은 link 내에 단순 text, 또는 react node를 넘겨주면됩니다. (ex. custom component)
 
 사용예시입니다.
