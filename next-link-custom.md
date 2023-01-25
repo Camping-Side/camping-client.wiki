@@ -76,7 +76,10 @@ export const Category = (props: any) => {
 
 ```
 querystring이 필요한경우 href안에 pathname, query로 이뤄진 object가 들어가면됩니다.
-<CustomLink></CustomLink>로 감싸진 여러 node들은 children으로 넘겨지고, CustomLink.tsx에서 a태그로 감싸집니다.
+```javascript
+<CustomLink></CustomLink>
+```
+로 감싸진 여러 node들은 children으로 넘겨지고, CustomLink.tsx에서 a태그로 감싸집니다.
 
 ![image](https://user-images.githubusercontent.com/59347641/214499464-8dcc9af9-88d0-44ca-9c78-89c504d3e708.png)
 
